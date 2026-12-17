@@ -1,6 +1,6 @@
 世界终端游戏引擎定制版NeoVeldrid。为了减小包体，在构建中仅包含Vulkan后端，DirectX和OpenGL后端将不会被包含到最终构建产物中。
 
-原仓库地址：(https://github.com/jhm-ciberman/neo-veldrid)，请为其点上Star，谢谢支持。
+原仓库地址：https://github.com/jhm-ciberman/neo-veldrid，请为其点上Star，谢谢支持。
 
 ![NeoVeldrid](https://raw.githubusercontent.com/jhm-ciberman/neo-veldrid/main/art/logo-horizontal.svg)
 
