@@ -10,7 +10,6 @@
 ## 差异
 
 - 仅保留 **Vulkan** 后端：构建时通过控制 `Directory.Build.props` 中的 `ExcludeD3D11`、`ExcludeOpenGL` 排除 DirectX 与 OpenGL 后端，以减小最终构建包体。
-- 移除上述后端对应的原生绑定依赖（Silk.NET.Direct3D11 / DXGI / OpenGL 等）。
 - 更新节奏跟随 WorldTerminal 引擎的需求，可能与上游存在差异。
 
 ## 获取真正的 NeoVeldrid
