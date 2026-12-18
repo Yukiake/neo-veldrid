@@ -4,8 +4,8 @@
     <PropertyGroup>
         <AssemblyTitle>NeoVeldrid</AssemblyTitle>
         <Product>NeoVeldrid</Product>
-        <Authors>Javier "Ciberman" Mora</Authors>
-        <Copyright>Copyright (c) 2017 Eric Mellino and Veldrid contributors, 2026 Javier Mora and NeoVeldrid contributors</Copyright>
+        <Authors>Javier "Ciberman" Mora; Yukiake</Authors>
+        <Copyright>Copyright (c) 2017 Eric Mellino and Veldrid contributors, 2026 Javier Mora and NeoVeldrid contributors, 2026 Yukiake and WorldTerminal contributors</Copyright>
     </PropertyGroup>
 
     <!-- Package Metadata -->
@@ -13,8 +13,8 @@
         <IsPackable>false</IsPackable> <!-- Default is false unless overridden. -->
         
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
-        <PackageProjectUrl>https://jhm-ciberman.github.io/neo-veldrid/</PackageProjectUrl>
-        <RepositoryUrl>https://github.com/jhm-ciberman/neo-veldrid.git</RepositoryUrl>
+        <PackageProjectUrl>https://github.com/Yukiake/neo-veldrid</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/Yukiake/neo-veldrid.git</RepositoryUrl>
         <RepositoryType>git</RepositoryType>
         
         <PackageIcon>icon.png</PackageIcon>
