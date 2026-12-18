@@ -56,8 +56,8 @@
     <!-- Set to true to exclude a backend from the build. -->
     <PropertyGroup>
         <ExcludeVulkan>false</ExcludeVulkan>
-        <ExcludeD3D11>false</ExcludeD3D11>
-        <ExcludeOpenGL>false</ExcludeOpenGL>
+        <ExcludeD3D11>true</ExcludeD3D11>
+        <ExcludeOpenGL>true</ExcludeOpenGL>
     </PropertyGroup>
 
     <!-- Repository Root Directory -->
